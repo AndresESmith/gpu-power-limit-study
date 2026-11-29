@@ -33,7 +33,6 @@ curve and Zero RPM off).
 - Order: The five power-limit settings were randomized into the following order:
 0%, +10%, -10%, -30%, and -20% (see run_order.txt). All four trials of each
 setting were performed consecutively.
-of a setting were run back to back
 - Start Condition: Before each run, the GPU was allowed to return to its 29°C
 idle temperature.
 - Constants: fan setting, start temperature, driver,
