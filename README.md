@@ -94,7 +94,7 @@ to 38°C at -30%.
 The hypothesis was partially supported. Lowering the power limit did improve energy 
 efficiency, but the predicted optimal setting of -20% was incorrect. Instead, -30% 
 provided the highest performance per watt, approximately 6.6% higher than -20%. The 
-+10% setting increased benchmark performance by only 3.3% compared to stock while 
++10% setting increased benchmark performance by only 3.3% (I predicted 2%) compared to stock while 
 increasing average power consumption by 8.8%, demonstrating diminishing returns at 
 higher power limits.
 
