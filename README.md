@@ -1,4 +1,4 @@
-# GPU Power Limit vs. Performance-per-Watt Characterization
+# GPU Power Limit vs. Performance-per-Watt - Efficiency Study
 
 ## Objective
 Measure how the power limit of an AMD Radeon RX 9070 (GIGABYTE GAMING OC) 
