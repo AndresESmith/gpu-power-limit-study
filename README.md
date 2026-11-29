@@ -13,7 +13,8 @@ tests a desktop GPU, not military hardware, but it uses the same idea:
 how much performance is sacrificed as the power limit is lowered, and how much 
 power consumption and heat generation are reduced in return.
 
-## Hypothesis (Written on November 3rd, 2026)
+## Hypothesis
+(Written on November 3rd, 2026)
 I predict performance-per-watt (score ÷ average watts) will be highest at -20% 
 because reducing the power limit improves energy efficiency by lowering power 
 consumption while letting the GPU maintain most of its clock speed and performance. 
@@ -52,7 +53,8 @@ requirements.txt`,
 then `python analysis.py`. data/raw/test.csv is an idle recording kept as a
 reference for the log format
 
-## Results (Generated and committed on November 21st, 2026)
+## Results
+(Generated and committed on November 21st, 2026)
 ![Score](plots/score_vs_power_limit.png)
 ![Performance per watt](plots/ppw_vs_power_limit.png)
 ![Peak temperature](plots/peak_temp_vs_power_limit.png)
